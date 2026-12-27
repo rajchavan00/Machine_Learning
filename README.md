@@ -1,4 +1,6 @@
-# Machine learning in 21 days
+# Machine Learning
+
+21 days of machine learning · Kaggle problems, worked equations and reproducible Jupyter notebooks
 
 **Raj Chavan** · [How to run a notebook](CONTRIBUTING.md) · [Pull requests](https://github.com/rajchavan00/mashine-learning/pulls)
 
