@@ -44,7 +44,7 @@ Question → data → inspect → clean → split → baseline → model → tun
 <!-- index -->
 **0 / 21 notebooks** · 9 foundations · 12 combinations
 
-First study · Linear regression · 28 December 2026
+Next study · Linear regression
 
 ### Explore by folder
 
@@ -52,12 +52,30 @@ First study · Linear regression · 28 December 2026
 - [Unsupervised](Unsupervised/)
 <!-- index -->
 
-## Learning path
+## 21-day traditional ML roadmap
 
-| Days | Focus | What to look for |
-| --- | --- | --- |
-| 01–07 | [Supervised learning](Supervised/) | Predict a number or a class from labelled examples. |
-| 08–09 | [Unsupervised learning](Unsupervised/) | Find groups and directions of variation without labels. |
-| 10–21 | Combined models | Test whether combining two or three methods improves on the individual models. |
+| Day | Study |
+| ---: | --- |
+| 01 | Linear Regression · supervised regression |
+| 02 | Logistic Regression · supervised classification |
+| 03 | K-Nearest Neighbors · supervised classification |
+| 04 | Decision Tree · supervised learning |
+| 05 | Random Forest · supervised learning |
+| 06 | Naive Bayes · supervised classification |
+| 07 | Support Vector Machine · supervised learning |
+| 08 | K-Means · unsupervised clustering |
+| 09 | Principal Component Analysis · unsupervised dimensionality reduction |
+| 10 | Linear Regression + Random Forest · compare regression models |
+| 11 | Logistic Regression + K-Nearest Neighbors · compare classifiers |
+| 12 | Decision Tree + Random Forest · single tree versus ensemble |
+| 13 | Naive Bayes + Logistic Regression · probabilistic classification |
+| 14 | Support Vector Machine + Logistic Regression · margin versus probability |
+| 15 | K-Means + PCA · cluster and visualise high-dimensional data |
+| 16 | K-Means + K-Nearest Neighbors · cluster-assisted classification |
+| 17 | PCA + Logistic Regression · compressed classification pipeline |
+| 18 | PCA + Support Vector Machine · reduced-space margin model |
+| 19 | Decision Tree + Random Forest + Logistic Regression · three-model comparison |
+| 20 | K-Means + PCA + K-Nearest Neighbors · unsupervised-to-supervised pipeline |
+| 21 | Final comparison · select and justify the best traditional ML pipeline |
 
 Compare scores within a study. Different datasets, units and test splits make cross-study rankings misleading.
