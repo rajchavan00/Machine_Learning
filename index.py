@@ -29,7 +29,7 @@ for path in Path(".").rglob("*.ipynb"):
     )
 
 assert sorted(rows) == list(range(1, len(rows) + 1)), "Missing day"
-lines = [f"**{len(rows)} / 21 notebooks** · 9 foundations · 12 combinations", ""]
+lines = [f"**{len(rows)} / 21 notebooks** · 9 algorithms · 11 concepts · 1 capstone", ""]
 if rows:
     lines += [
         "| Day | Problem | Track | Methods | Result |",
