@@ -1,0 +1,50 @@
+name: Notebook checks
+on:
+  pull_request:
+  push:
+    branches: ['feature/day-*', main]
+permissions:
+  contents: read
+jobs:
+  execute:
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/feature/day-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Run the day's notebook from a clean kernel
+        run: |
+          day=$(echo "$GITHUB_REF_NAME" | cut -d- -f2)
+          [[ "$day" =~ ^[0-9]{2}$ ]]
+          shopt -s nullglob
+          files=(Supervised/*/Day-"$day"-*.ipynb Unsupervised/*/Day-"$day"-*.ipynb)
+          test "${#files[@]}" = 1
+          jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=180 "${files[0]}"
+          python index.py
+          git add README.md "${files[0]}"
+      - name: Save successful results to the feature branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --cached --quiet && exit 0
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git commit -m "Record notebook results and refresh the index"
+          gh auth setup-git
+          git push origin "HEAD:$GITHUB_REF_NAME"
+  validate:
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 index.py && git diff --exit-code README.md
