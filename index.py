@@ -37,7 +37,7 @@ if rows:
     ]
     lines += [rows[n] for n in sorted(rows)]
 else:
-    lines.append("First study · Linear regression · 28 December 2026")
+    lines.append("Next study · Linear regression")
 lines += ["", "### Explore by folder", ""]
 for track in tracks:
     lines.append(f"- [{track}]({track}/)")
