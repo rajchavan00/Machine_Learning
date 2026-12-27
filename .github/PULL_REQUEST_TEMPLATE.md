@@ -1,0 +1,1 @@
+## Summary\n\nDescribe the problem, dataset and main result.\n\n## Validation\n\n- [ ] All notebook cells were executed successfully.\n- [ ] Outputs are saved in the notebook.\n- [ ] The baseline and final model are compared.\n- [ ] Leakage, limitations and failure cases are documented.\n- [ ] No raw data, credentials or generated environments are included.\n

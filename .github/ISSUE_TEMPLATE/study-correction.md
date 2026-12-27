@@ -1,0 +1,1 @@
+---\nname: Study correction\nabout: Report an issue in a notebook, explanation or result\ntitle: "[Correction] "\nlabels: documentation\nassignees: ""\n---\n\n## Study\n\nWhich day or file is affected?\n\n## Issue\n\nWhat needs correction?\n\n## Evidence\n\nInclude a reproducible example or source where possible.\n
