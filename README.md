@@ -2,7 +2,7 @@
 
 21 days of machine learning · Kaggle problems, worked equations and reproducible Jupyter notebooks
 
-· [How to run a notebook](CONTRIBUTING.md) · [Algorithm reference](ALGORITHM_REFERENCE.md)
+**Raj Chavan** · [How to run a notebook](CONTRIBUTING.md) · [Algorithm reference](ALGORITHM_REFERENCE.md) · [Pull requests](https://github.com/rajchavan00/Machine_Learning/pulls)
 
 This repository is a practical, beginner-friendly ML reference. Each study starts with a small Kaggle dataset and ends with a measured answer. Open a notebook to see the data, equations, plots, code and mistakes.
 
@@ -42,7 +42,7 @@ Question → data → inspect → clean → split → baseline → model → tun
 **Unsupervised learning** has no target label. Clustering groups similar rows and dimensionality reduction compresses features while retaining structure.
 
 <!-- index -->
-**0 / 21 notebooks** · 9 foundations · 12 combinations
+**0 / 21 notebooks** · 9 algorithms · 11 concepts · 1 capstone
 
 Next study · Linear regression
 
@@ -65,17 +65,17 @@ Next study · Linear regression
 | 07 | Support Vector Machine · supervised learning |
 | 08 | K-Means · unsupervised clustering |
 | 09 | Principal Component Analysis · unsupervised dimensionality reduction |
-| 10 | Linear Regression + Random Forest · compare regression models |
-| 11 | Logistic Regression + K-Nearest Neighbors · compare classifiers |
-| 12 | Decision Tree + Random Forest · single tree versus ensemble |
-| 13 | Naive Bayes + Logistic Regression · probabilistic classification |
-| 14 | Support Vector Machine + Logistic Regression · margin versus probability |
-| 15 | K-Means + PCA · cluster and visualise high-dimensional data |
-| 16 | K-Means + K-Nearest Neighbors · cluster-assisted classification |
-| 17 | PCA + Logistic Regression · compressed classification pipeline |
-| 18 | PCA + Support Vector Machine · reduced-space margin model |
-| 19 | Decision Tree + Random Forest + Logistic Regression · three-model comparison |
-| 20 | K-Means + PCA + K-Nearest Neighbors · unsupervised-to-supervised pipeline |
-| 21 | Final comparison · select and justify the best traditional ML pipeline |
+| 10 | Data collection, dataset documentation and problem framing · concept |
+| 11 | Exploratory data analysis and visualisation · concept |
+| 12 | Missing values, outliers and categorical encoding · concept |
+| 13 | Scaling, transformations and preprocessing pipelines · concept |
+| 14 | Feature engineering and feature selection · concept |
+| 15 | Train, validation and test splits · concept |
+| 16 | Cross-validation and reliable evaluation metrics · concept |
+| 17 | Hyperparameter tuning and model selection · concept |
+| 18 | Imbalanced data, thresholds and error analysis · concept |
+| 19 | Explainability, fairness, reproducibility and model limits · concept |
+| 20 | End-to-end ML project design and deployment checklist · concept |
+| 21 | Capstone · identify and solve a real-world problem using the complete workflow |
 
-Compare scores within a study. Different datasets, units and test splits make cross-study rankings misleading.
+The capstone must define a real-world problem, justify the dataset, compare suitable baseline and traditional models, prevent leakage, tune on validation data, evaluate on held-out data, explain errors, document limitations and present an actionable conclusion. Compare scores within a study. Different datasets, units and test splits make cross-study rankings misleading.
