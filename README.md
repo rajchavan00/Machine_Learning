@@ -2,7 +2,7 @@
 
 21 days of machine learning · Kaggle problems, worked equations and reproducible Jupyter notebooks
 
-**Raj Chavan** · [How to run a notebook](CONTRIBUTING.md) · [Algorithm reference](ALGORITHM_REFERENCE.md) · [Pull requests](https://github.com/rajchavan00/Machine_Learning/pulls)
+· [How to run a notebook](CONTRIBUTING.md) · [Algorithm reference](ALGORITHM_REFERENCE.md)
 
 This repository is a practical, beginner-friendly ML reference. Each study starts with a small Kaggle dataset and ends with a measured answer. Open a notebook to see the data, equations, plots, code and mistakes.
 
