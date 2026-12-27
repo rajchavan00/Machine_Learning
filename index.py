@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 rows = {}
-tracks = ("Supervised", "Unsupervised", "Capstone")
+tracks = ("Supervised", "Unsupervised")
 for path in Path(".").rglob("*.ipynb"):
     if ".ipynb_checkpoints" in path.parts:
         continue
@@ -29,7 +29,7 @@ for path in Path(".").rglob("*.ipynb"):
     )
 
 assert sorted(rows) == list(range(1, len(rows) + 1)), "Missing day"
-lines = [f"**{len(rows)} / 21 notebooks** · 9 algorithms · 11 concepts · 1 capstone", ""]
+lines = [f"**{len(rows)} / 21 notebooks** · 9 algorithms · 12 concepts", ""]
 if rows:
     lines += [
         "| Day | Problem | Track | Methods | Result |",

@@ -1,6 +1,6 @@
 # Machine Learning
 
-21 executed notebooks covering the traditional machine-learning workflow from data preparation to a real-world capstone.
+21 executed notebooks covering the traditional machine-learning workflow from data preparation to a complete project design.
 
 [Run a notebook](CONTRIBUTING.md) · [Algorithm reference](ALGORITHM_REFERENCE.md)
 
@@ -36,12 +36,12 @@ Every notebook states the problem, identifies the target and features, documents
 | 18 | Imbalanced data and error analysis | Set thresholds and investigate costly errors |
 | 19 | Explainability, fairness and limits | Audit predictions and communicate uncertainty |
 | 20 | End-to-end project design | Turn an experiment into a deliverable |
-| 21 | Capstone: real-world ML solution | Identify a real problem and solve it end to end |
+| 21 | End-to-end ML project design | Plan a complete traditional ML solution |
 
 ## Progress
 
 <!-- index -->
-**0 / 21 notebooks** · 9 algorithms · 11 concepts · 1 capstone
+**0 / 21 notebooks** · 9 algorithms · 12 concepts
 
 Next study · Linear regression
 
@@ -54,12 +54,22 @@ Next study · Linear regression
 ## Repository layout
 
 ```text
-Supervised/<algorithm-or-concept>/Day-XX-project.ipynb
-Unsupervised/<algorithm-or-concept>/Day-XX-project.ipynb
-Capstone/Day-21-real-world-solution.ipynb
-ALGORITHM_REFERENCE.md
-CONTRIBUTING.md
-requirements.txt
+Machine_Learning/
+├── Supervised/
+│   ├── Linear-Regression/
+│   │   └── Day-01-project.ipynb
+│   └── <algorithm-or-concept>/
+│       └── Day-XX-project.ipynb
+├── Unsupervised/
+│   ├── K-Means/
+│   │   └── Day-08-project.ipynb
+│   └── <algorithm-or-concept>/
+│       └── Day-XX-project.ipynb
+├── ALGORITHM_REFERENCE.md
+├── CONTRIBUTING.md
+├── index.py
+├── requirements.txt
+└── .github/workflows/notebooks.yml
 ```
 
-The capstone must define a real problem and success metric, justify its public dataset, build a baseline, compare suitable traditional models, prevent leakage, tune on validation data, evaluate on held-out data, analyse errors and state a practical recommendation.
+Each notebook belongs to one learning track, uses the `Day-XX-project.ipynb` naming convention and keeps its executed outputs in the committed file.
