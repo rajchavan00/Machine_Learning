@@ -1,45 +1,44 @@
-# Machine Learning Study Book
+# Machine Learning
 
-21 days of machine learning · Kaggle problems, worked equations and reproducible Jupyter notebooks
+21 executed notebooks covering the traditional machine-learning workflow from data preparation to a real-world capstone.
 
-**Raj Chavan** · [How to run a notebook](CONTRIBUTING.md) · [Algorithm reference](ALGORITHM_REFERENCE.md) · [Pull requests](https://github.com/rajchavan00/Machine_Learning/pulls)
+[Run a notebook](CONTRIBUTING.md) · [Algorithm reference](ALGORITHM_REFERENCE.md)
 
-This repository is a practical, beginner-friendly ML reference. Each study starts with a small Kaggle dataset and ends with a measured answer. Open a notebook to see the data, equations, plots, code and mistakes.
-
-## How to study this repository
-
-1. Read the algorithm chapter before opening its notebook.
-2. Write the problem in one sentence and identify the target, features and learning type.
-3. Build a simple baseline. A model is useful only when it improves on that baseline.
-4. Split data before fitting preprocessing. Use a pipeline so test data cannot leak into training.
-5. Train, tune on validation data, evaluate once on the held-out test set and explain the result.
-6. Change one idea at a time. Record the score, graph and limitation so the experiment is reproducible.
-
-## The ML workflow
+## Workflow
 
 ```text
-Question → data → inspect → clean → split → baseline → model → tune → test → explain
+question → data → inspection → preparation → baseline → model → validation → test → analysis
 ```
 
-## Core vocabulary
+Every notebook states the problem, identifies the target and features, documents the dataset, uses a reproducible split, fits preprocessing on training data only, compares against a baseline, reports metrics and includes the executed cell outputs. Raw datasets and credentials stay out of the repository.
 
-| Term | Meaning |
-| --- | --- |
-| Feature `X` | An input column used to make a prediction. |
-| Target `y` | The value or class the model must predict. |
-| Training set | Examples used to fit model parameters. |
-| Validation set | Examples used to choose model settings. |
-| Test set | Unseen examples used for the final estimate. |
-| Parameter | Learned from data, such as a regression weight. |
-| Hyperparameter | Chosen before training, such as tree depth or `k`. |
-| Overfitting | Excellent training results with weak unseen results. |
-| Underfitting | A model too simple to capture the useful pattern. |
+## Roadmap
 
-## Learning types
+| Day | Topic | Project |
+| ---: | --- | --- |
+| 01 | Linear Regression | House-price prediction |
+| 02 | Logistic Regression | Customer churn classification |
+| 03 | K-Nearest Neighbors | Iris species classification |
+| 04 | Decision Tree | Loan approval classification |
+| 05 | Random Forest | Flight-delay classification |
+| 06 | Naive Bayes | News-category classification |
+| 07 | Support Vector Machine | Handwritten-digit classification |
+| 08 | K-Means | Customer segmentation |
+| 09 | Principal Component Analysis | High-dimensional data visualisation |
+| 10 | Problem framing and dataset documentation | Turn a business question into an ML specification |
+| 11 | Exploratory data analysis | Find distributions, relationships and data-quality issues |
+| 12 | Missing values, outliers and encoding | Build a robust cleaning pipeline |
+| 13 | Scaling and preprocessing pipelines | Compare raw and transformed features |
+| 14 | Feature engineering and selection | Improve a baseline with meaningful features |
+| 15 | Train, validation and test splits | Measure generalisation without leakage |
+| 16 | Cross-validation and metrics | Choose metrics that match the decision |
+| 17 | Hyperparameter tuning | Select a model using a reproducible search |
+| 18 | Imbalanced data and error analysis | Set thresholds and investigate costly errors |
+| 19 | Explainability, fairness and limits | Audit predictions and communicate uncertainty |
+| 20 | End-to-end project design | Turn an experiment into a deliverable |
+| 21 | Capstone: real-world ML solution | Identify a real problem and solve it end to end |
 
-**Supervised learning** uses labelled examples. Regression predicts numbers and classification predicts categories.
-
-**Unsupervised learning** has no target label. Clustering groups similar rows and dimensionality reduction compresses features while retaining structure.
+## Progress
 
 <!-- index -->
 **0 / 21 notebooks** · 9 algorithms · 11 concepts · 1 capstone
@@ -52,30 +51,15 @@ Next study · Linear regression
 - [Unsupervised](Unsupervised/)
 <!-- index -->
 
-## 21-day traditional ML roadmap
+## Repository layout
 
-| Day | Study |
-| ---: | --- |
-| 01 | Linear Regression · supervised regression |
-| 02 | Logistic Regression · supervised classification |
-| 03 | K-Nearest Neighbors · supervised classification |
-| 04 | Decision Tree · supervised learning |
-| 05 | Random Forest · supervised learning |
-| 06 | Naive Bayes · supervised classification |
-| 07 | Support Vector Machine · supervised learning |
-| 08 | K-Means · unsupervised clustering |
-| 09 | Principal Component Analysis · unsupervised dimensionality reduction |
-| 10 | Data collection, dataset documentation and problem framing · concept |
-| 11 | Exploratory data analysis and visualisation · concept |
-| 12 | Missing values, outliers and categorical encoding · concept |
-| 13 | Scaling, transformations and preprocessing pipelines · concept |
-| 14 | Feature engineering and feature selection · concept |
-| 15 | Train, validation and test splits · concept |
-| 16 | Cross-validation and reliable evaluation metrics · concept |
-| 17 | Hyperparameter tuning and model selection · concept |
-| 18 | Imbalanced data, thresholds and error analysis · concept |
-| 19 | Explainability, fairness, reproducibility and model limits · concept |
-| 20 | End-to-end ML project design and deployment checklist · concept |
-| 21 | Capstone · identify and solve a real-world problem using the complete workflow |
+```text
+Supervised/<algorithm-or-concept>/Day-XX-project.ipynb
+Unsupervised/<algorithm-or-concept>/Day-XX-project.ipynb
+Capstone/Day-21-real-world-solution.ipynb
+ALGORITHM_REFERENCE.md
+CONTRIBUTING.md
+requirements.txt
+```
 
-The capstone must define a real-world problem, justify the dataset, compare suitable baseline and traditional models, prevent leakage, tune on validation data, evaluate on held-out data, explain errors, document limitations and present an actionable conclusion. Compare scores within a study. Different datasets, units and test splits make cross-study rankings misleading.
+The capstone must define a real problem and success metric, justify its public dataset, build a baseline, compare suitable traditional models, prevent leakage, tune on validation data, evaluate on held-out data, analyse errors and state a practical recommendation.

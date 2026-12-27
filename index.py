@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 rows = {}
-tracks = ("Supervised", "Unsupervised")
+tracks = ("Supervised", "Unsupervised", "Capstone")
 for path in Path(".").rglob("*.ipynb"):
     if ".ipynb_checkpoints" in path.parts:
         continue
