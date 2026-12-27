@@ -1,8 +1,12 @@
 # Machine Learning
 
-21 executed notebooks covering the traditional machine-learning workflow from data preparation to a complete project design.
+A 21-day study plan for classical machine learning. The [progress index](#progress) links to completed notebooks.
 
 [Run a notebook](CONTRIBUTING.md) · [Algorithm reference](ALGORITHM_REFERENCE.md)
+
+## Start here
+
+Read the [supervised](Supervised/) and [unsupervised](Unsupervised/) guides for worked examples. Install [the dependencies](requirements.txt) with `python -m pip install -r requirements.txt`, then start `jupyter lab`.
 
 ## Workflow
 
@@ -51,7 +55,7 @@ Next study · Linear regression
 - [Unsupervised](Unsupervised/)
 <!-- index -->
 
-## Repository layout
+## Notebook naming examples
 
 ```text
 Machine_Learning/
@@ -72,4 +76,4 @@ Machine_Learning/
 └── .github/workflows/notebooks.yml
 ```
 
-Each notebook belongs to one learning track, uses the `Day-XX-project.ipynb` naming convention and keeps its executed outputs in the committed file.\n## Start here\n\n1. Read [ALGORITHM_REFERENCE.md](ALGORITHM_REFERENCE.md) for the theory and formulas.\n2. Follow the roadmap from Day 01 in order.\n3. Run the notebook locally with the dependencies in [requirements.txt](requirements.txt).\n4. Compare the baseline, validation result and held-out test result.\n5. Read the conclusion and limitations before using a model in a new problem.\n\n## Project standard\n\nEvery notebook must contain a problem statement, dataset source, data dictionary, exploratory analysis, leakage-safe preprocessing, baseline, model, metrics, plots, error analysis and a plain-language conclusion. Notebook outputs must be saved in the committed file. Raw datasets, credentials and generated environments do not belong in Git.\n\n## Contributing\n\nUse [CONTRIBUTING.md](CONTRIBUTING.md) for the notebook naming, execution and review requirements.\n
+Each notebook belongs to one learning track, uses the `Day-XX-project.ipynb` naming convention and keeps its executed outputs in the committed file.
