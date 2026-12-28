@@ -29,17 +29,17 @@ Every notebook states the problem, identifies the target and features, documents
 | 07 | Support Vector Machine | Handwritten-digit classification |
 | 08 | K-Means | Customer segmentation |
 | 09 | Principal Component Analysis | High-dimensional data visualisation |
-| 10 | Problem framing and dataset documentation | Turn a business question into an ML specification |
+| 10 | Data collection, problem framing and dataset documentation | Turn a business question into an ML specification |
 | 11 | Exploratory data analysis | Find distributions, relationships and data-quality issues |
-| 12 | Missing values, outliers and encoding | Build a robust cleaning pipeline |
-| 13 | Scaling and preprocessing pipelines | Compare raw and transformed features |
-| 14 | Feature engineering and selection | Improve a baseline with meaningful features |
-| 15 | Train, validation and test splits | Measure generalisation without leakage |
-| 16 | Cross-validation and metrics | Choose metrics that match the decision |
-| 17 | Hyperparameter tuning | Select a model using a reproducible search |
-| 18 | Imbalanced data and error analysis | Set thresholds and investigate costly errors |
-| 19 | Explainability, fairness and limits | Audit predictions and communicate uncertainty |
-| 20 | End-to-end project design | Turn an experiment into a deliverable |
+| 12 | Missing values and outliers | Build a robust cleaning pipeline |
+| 13 | Categorical encoding | Compare encodings for categorical features |
+| 14 | Scaling and preprocessing pipelines | Compare raw and transformed features |
+| 15 | Feature engineering and selection | Improve a baseline with meaningful features |
+| 16 | Train, validation and test splits | Measure generalisation without leakage |
+| 17 | Cross-validation and metrics | Choose metrics that match the decision |
+| 18 | Hyperparameter tuning | Select a model using a reproducible search |
+| 19 | Imbalanced data and error analysis | Set thresholds and investigate costly errors |
+| 20 | Explainability, fairness, reproducibility and limits | Audit predictions and communicate uncertainty |
 | 21 | End-to-end ML project design | Plan a complete traditional ML solution |
 
 ## Progress
@@ -64,7 +64,7 @@ Every notebook states the problem, identifies the target and features, documents
 Machine_Learning/
 ├── Supervised/
 │   ├── Linear-Regression/
-│   │   └── Day-01-project.ipynb
+│   │   └── Day-01-house-prices.ipynb
 │   └── <algorithm-or-concept>/
 │       └── Day-XX-project.ipynb
 ├── Unsupervised/
