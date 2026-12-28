@@ -45,13 +45,16 @@ Every notebook states the problem, identifies the target and features, documents
 ## Progress
 
 <!-- index -->
-**0 / 21 notebooks** · 9 algorithms · 12 concepts
+**1 / 21 notebooks** · 9 algorithms · 12 concepts
 
-Next study · Linear regression
+| Day | Problem | Track | Methods | Result |
+| ---: | --- | --- | --- | --- |
+| 01 | [House prices](Supervised/Linear-Regression/Day-01-house-prices.ipynb) | Supervised | Linear Regression | MAE 4.30 thousand USD |
 
 ### Explore by folder
 
 - [Supervised](Supervised/)
+  - [Linear Regression](Supervised/Linear-Regression/)
 - [Unsupervised](Unsupervised/)
 <!-- index -->
 
