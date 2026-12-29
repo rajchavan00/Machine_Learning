@@ -45,16 +45,18 @@ Every notebook states the problem, identifies the target and features, documents
 ## Progress
 
 <!-- index -->
-**1 / 21 notebooks** · 9 algorithms · 12 concepts
+**2 / 21 notebooks** · 9 algorithms · 12 concepts
 
 | Day | Problem | Track | Methods | Result |
 | ---: | --- | --- | --- | --- |
 | 01 | [House prices](Supervised/Linear-Regression/Day-01-house-prices.ipynb) | Supervised | Linear Regression | MAE 4.30 thousand USD |
+| 02 | [Customer churn](Supervised/Logistic-Regression/Day-02-customer-churn.ipynb) | Supervised | Logistic Regression | ROC AUC 0.833 |
 
 ### Explore by folder
 
 - [Supervised](Supervised/)
   - [Linear Regression](Supervised/Linear-Regression/)
+  - [Logistic Regression](Supervised/Logistic-Regression/)
 - [Unsupervised](Unsupervised/)
 <!-- index -->
 
