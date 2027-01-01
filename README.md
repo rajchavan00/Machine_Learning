@@ -4,6 +4,14 @@ A 21-day study plan for classical machine learning. The [progress index](#progre
 
 [Run a notebook](CONTRIBUTING.md) · [Algorithm reference](ALGORITHM_REFERENCE.md)
 
+
+## Project brief
+
+- **Objective** — Work through 21 classical machine learning exercises in a reproducible notebook series.
+- **Why it matters** — It is easier to revise a method when the problem, baseline and evaluation are in one place.
+- **Approach** — Start with a simple baseline, fit on training data and document the errors after evaluation.
+- **End goal** — Build a reference that helps explain when a method fits a problem and what its result means.
+
 ## Start here
 
 Read the [supervised](Supervised/) and [unsupervised](Unsupervised/) guides for worked examples. Install [the dependencies](requirements.txt) with `python -m pip install -r requirements.txt`, then start `jupyter lab`.
