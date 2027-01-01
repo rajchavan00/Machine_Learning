@@ -45,7 +45,7 @@ Every notebook states the problem, identifies the target and features, documents
 ## Progress
 
 <!-- index -->
-**4 / 21 notebooks** · 9 algorithms · 12 concepts
+**5 / 21 notebooks** · 9 algorithms · 12 concepts
 
 | Day | Problem | Track | Methods | Result |
 | ---: | --- | --- | --- | --- |
@@ -53,6 +53,7 @@ Every notebook states the problem, identifies the target and features, documents
 | 02 | [Customer churn](Supervised/Logistic-Regression/Day-02-customer-churn.ipynb) | Supervised | Logistic Regression | ROC AUC 0.833 |
 | 03 | [Iris species](Supervised/K-Nearest-Neighbors/Day-03-iris-species.ipynb) | Supervised | K Nearest Neighbors | Accuracy 1.000 |
 | 04 | [Credit approval](Supervised/Decision-Tree/Day-04-credit-approval.ipynb) | Supervised | Decision Tree | Accuracy 0.913 |
+| 05 | [Flight delay](Supervised/Random-Forest/Day-05-flight-delay.ipynb) | Supervised | Random Forest | Accuracy 0.770 |
 
 ### Explore by folder
 
@@ -61,6 +62,7 @@ Every notebook states the problem, identifies the target and features, documents
   - [K Nearest Neighbors](Supervised/K-Nearest-Neighbors/)
   - [Linear Regression](Supervised/Linear-Regression/)
   - [Logistic Regression](Supervised/Logistic-Regression/)
+  - [Random Forest](Supervised/Random-Forest/)
 - [Unsupervised](Unsupervised/)
 <!-- index -->
 
