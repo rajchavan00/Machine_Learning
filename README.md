@@ -53,7 +53,7 @@ Every notebook states the problem, identifies the target and features, documents
 ## Progress
 
 <!-- index -->
-**5 / 21 notebooks** · 9 algorithms · 12 concepts
+**6 / 21 notebooks** · 9 algorithms · 12 concepts
 
 | Day | Problem | Track | Methods | Result |
 | ---: | --- | --- | --- | --- |
@@ -62,6 +62,7 @@ Every notebook states the problem, identifies the target and features, documents
 | 03 | [Iris species](Supervised/K-Nearest-Neighbors/Day-03-iris-species.ipynb) | Supervised | K Nearest Neighbors | Accuracy 1.000 |
 | 04 | [Credit approval](Supervised/Decision-Tree/Day-04-credit-approval.ipynb) | Supervised | Decision Tree | Accuracy 0.913 |
 | 05 | [Flight delay](Supervised/Random-Forest/Day-05-flight-delay.ipynb) | Supervised | Random Forest | Accuracy 0.770 |
+| 06 | [News category](Supervised/Naive-Bayes/Day-06-news-category.ipynb) | Supervised | Naive Bayes | Accuracy 1.000 |
 
 ### Explore by folder
 
@@ -70,6 +71,7 @@ Every notebook states the problem, identifies the target and features, documents
   - [K Nearest Neighbors](Supervised/K-Nearest-Neighbors/)
   - [Linear Regression](Supervised/Linear-Regression/)
   - [Logistic Regression](Supervised/Logistic-Regression/)
+  - [Naive Bayes](Supervised/Naive-Bayes/)
   - [Random Forest](Supervised/Random-Forest/)
 - [Unsupervised](Unsupervised/)
 <!-- index -->
